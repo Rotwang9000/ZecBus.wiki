@@ -1,5 +1,14 @@
 Welcome to the ZecBus wiki!
 
+# Zcash Bus Station Wiki
+Welcome to the Zcash Bus Station Wiki! This project coordinates anonymous ZEC-to-RUNE swaps using shielded transactions and decentralized caching. Explore the following pages:
+- [System Architecture](System-Architecture)
+- [User Guide](User-Guide)
+- [Developer Guide](Developer-Guide)
+- [Reputation System](Reputation-System)
+- [FAQ](FAQ)
+- [Roadmap](Roadmap)
+- [Community](Community)
 
 #### **Wiki Structure**
 1. **Home**: Overview of the project and quick links to key pages.
