@@ -8,3 +8,4 @@ Learn how to join a bus, generate memos, and check your reputation.
 ## Reputation
 - Generate a zk-SNARK proof to display badges like “Veteran Rider.”
 *(To be expanded with step-by-step instructions and screenshots.)*
+[Memos](Memos)
