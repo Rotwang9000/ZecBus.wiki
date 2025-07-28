@@ -1,15 +1,4 @@
-# Zcash Bus Station Wiki
-Welcome to the Zcash Bus Station Wiki! This project coordinates anonymous ZEC-to-RUNE swaps using shielded transactions and decentralized caching. Explore the following pages:
-- [System Architecture](System-Architecture)
-- [Memo Format](Memo-Format)
-- [User Guide](User-Guide)
-- [Developer Guide](Developer-Guide)
-- [Reputation System](Reputation-System)
-- [FAQ](FAQ)
-- [Roadmap](Roadmap)
-- [Community](Community)
-
-# Memo Format
+# Memos
 
 The Zcash Bus Station uses a colon-separated memo format in Zcash shielded transactions to specify swap details for ZEC-to-RUNE swaps. This page describes the format, its validation rules, and how to generate memos.
 
